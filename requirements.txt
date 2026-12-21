@@ -1,0 +1,8 @@
+# Direct dependencies; exact versions were not recorded in the original Kaggle run.
+duckdb
+yfinance
+pandas
+numpy
+matplotlib
+notebook
+ipykernel

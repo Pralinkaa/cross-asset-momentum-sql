@@ -1,0 +1,6 @@
+ticker,asset_class,signal_months,selected_months,selection_frequency_pct,average_target_weight_pct
+QQQ,Equity,126,80.0,63.49,31.75
+SPY,Equity,126,54.0,42.86,21.43
+GLD,Commodity,126,49.0,38.89,19.44
+IWM,Equity,126,43.0,34.13,17.06
+TLT,Fixed Income,126,26.0,20.63,10.32
